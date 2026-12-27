@@ -15,5 +15,4 @@ Module 1: Introduction to Full Stack Development (TS Academy path)
 - **API:** A messenger/waiter that lets two programs talk.
 
 ## Project Ideas Parking Lot
-- Idea 1: [A daily problem you have seen at home, school, or a shop]
-- Idea 2: [A second problem]
+- Idea 1: [people struggling in auditing against their stocks error in auditing time taking]
